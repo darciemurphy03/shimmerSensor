@@ -37,8 +37,8 @@ allprojects {
                     gpr.usr=GITHUB_USER_ID 
                     gpr.key=PERSONAL_ACCESS_TOKEN 
                 */
-                username = project.findProperty("gpr.usr") ?: System.getenv("USERNAME")
-                password = project.findProperty("gpr.key") ?: System.getenv("TOKEN")
+                username = "darciemurphy03"
+                password = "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"
                 /* should the above not work key in your username and password directly e.g.
                   username = "username"
                   password = "password"
@@ -57,8 +57,8 @@ allprojects {
                     gpr.usr=GITHUB_USER_ID 
                     gpr.key=PERSONAL_ACCESS_TOKEN 
                 */
-                username = project.findProperty("gpr.usr") ?: System.getenv("USERNAME")
-                password = project.findProperty("gpr.key") ?: System.getenv("TOKEN")
+                username = "darciemurphy03"
+                password = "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"
                 /* should the above not work key in your username and password directly e.g.
                   username = "username"
                   password = "password"
